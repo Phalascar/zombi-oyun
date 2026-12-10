@@ -30,17 +30,21 @@ dalga gelen zombiler. Ne kadar dayanabilirsin?
 ## Nasıl oynanır
 - Garajdan silahını seçip kepengi aç ve caddeye çık.
 - Zombiler rögarlardan dalga dalga çıkar. Her dalga daha kalabalık ve daha güçlüdür.
-- Her dalgadan sonra silahın ya da karakterin için bir kart seçersin.
+- Her dalgadan sonra bir ödül seçersin. Silahın 2-3 dalgada bir güçlenir; aradaki dalgalarda
+  ateş, şok, patlayıcı, doktor ve atılma güçleri, fazladan can, bomba ya da ganimet çıkar.
+  Ne zaman neyi alacağını düşün.
 - Her 5. dalgada bir boss gelir: USTABAŞI, KASAP, KAFES.
-- Ölünce garaja dönersin. Kazandığın puanla zombileşme ağacında güçlenir, atölyede yeni
-  silahlar açarsın. Her koşuda biraz daha ileri gidersin.
+- Ölünce garaja dönersin. Kazandığın puanla caddeyi döşersin: patlayıcı varil, ateş varili,
+  dikenli tel, kum torbası, hurda araba, mayın, sağlık dolabı, bomba sandığı ve taret. Koyduğun
+  her şey kalıcıdır ve her dalgada yenilenir. Atölyede yeni silahlar, tezgâhta kalıcı
+  güçlendirmeler açarsın. Her koşuda biraz daha ileri gidersin.
 
 | | Telefon | Bilgisayar |
 |---|---|---|
 | Hareket | Sol çubuk | WASD |
 | Ateş | ATEŞ tuşu (en yakın zombiye nişan alır) | Fare ile nişan al, sol tık |
 | Bomba | BOMBA tuşu | G ya da sağ tık |
-| Atılma (ağaçta açılır) | ATIL tuşu | Boşluk |
+| Atılma | ATIL tuşu | Boşluk ya da Shift |
 
 ## Zombiler
 - **Sıradan zombiler**: yürür, bazıları koşar.
@@ -54,7 +58,7 @@ dalga gelen zombiler. Ne kadar dayanabilirsin?
 | | |
 |---|---|
 | ![TÜKÜREN](gorseller/tukuren.png) | ![Asit ve PATLAYAN](gorseller/asit.png) |
-| ![Cadde](gorseller/cadde.png) | |
+| ![CADDE ekranı: puanla caddeye eşya koy](gorseller/cadde_ekrani.png) | ![Dalga ödülü](gorseller/odul.png) |
 
 ## Teşekkürler
 - Zombi iskeletleri ve animasyonları: [Quaternius](https://quaternius.com) (CC0)
