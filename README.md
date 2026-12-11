@@ -1,4 +1,6 @@
-# Zombi Oyunu
+# Zombie Street
+
+<img src="gorseller/logo.png" alt="ZOMBIE STREET" width="420">
 
 Mürekkep noir tarzında, yukarıdan bakışlı bir zombi nişancı oyunu. Gece, tek bir cadde ve dalga
 dalga gelen zombiler. Ne kadar dayanabilirsin?
@@ -11,20 +13,21 @@ dalga gelen zombiler. Ne kadar dayanabilirsin?
 
 **[En son sürümü indir](../../releases/latest)**. Sayfanın altındaki **Assets** kısmında:
 
-- **ZombiPrototip.apk**: Android telefon için
-- **ZombiOyunu-Windows.zip**: Windows bilgisayar için
+- **ZombieStreet.apk**: Android telefon için
+- **ZombieStreet-Windows.zip**: Windows bilgisayar için
 
 ### Android telefona kurulum
-1. `ZombiPrototip.apk` dosyasını telefonda indir ve aç.
+1. `ZombieStreet.apk` dosyasını telefonda indir ve aç.
 2. Telefon "bu kaynaktan uygulama yüklemeye izin ver" diye sorarsa izin ver.
 3. Play Koruma "tanınmayan uygulama" uyarısı verebilir. Oyun Play Store'da olmadığı için bu
    uyarı çıkar; "Yine de yükle" de.
 4. Gerekenler: Android 8 veya üstü, 64 bit bir telefon.
-5. Yeni sürüm çıkınca yenisini eskisinin üstüne kur. Kayıtların silinmez.
+5. Yeni sürüm çıkınca yenisini eskisinin üstüne kur. Kayıtların silinmez (eski adı "Zombi Prototip"
+   olan sürümün üstüne de kurulur).
 
 ### Windows bilgisayara kurulum
-1. `ZombiOyunu-Windows.zip` dosyasını indir, sağ tıkla ve "Tümünü ayıkla" de.
-2. `ZombiOyunu` klasöründeki `ZombiPrototip.exe` dosyasını aç.
+1. `ZombieStreet-Windows.zip` dosyasını indir, sağ tıkla ve "Tümünü ayıkla" de.
+2. `ZombieStreet` klasöründeki `ZombieStreet.exe` dosyasını aç.
 3. Windows "bilgisayarınız korundu" derse "Ek bilgi" ve ardından "Yine de çalıştır" de.
 
 ## Nasıl oynanır
@@ -43,8 +46,8 @@ dalga gelen zombiler. Ne kadar dayanabilirsin?
 |---|---|---|
 | Hareket | Sol çubuk | WASD |
 | Ateş | ATEŞ tuşu (en yakın zombiye nişan alır) | Fare ile nişan al, sol tık |
-| Bomba | BOMBA tuşu | G ya da sağ tık |
-| Atılma | ATIL tuşu | Boşluk ya da Shift |
+| Bomba | BOMBA tuşu (en kalabalık zombi grubuna nişan alır) | G ya da sağ tık |
+| Atılma | ATIL tuşu (ATEŞ'in üstünde) | Boşluk ya da Shift |
 
 ## Zombiler
 - **Sıradan zombiler**: yürür, bazıları koşar.
