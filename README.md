@@ -1,6 +1,6 @@
 # Zombie Street
 
-<img src="gorseller/logo.png" alt="ZOMBIE STREET" width="420">
+<img src="gorseller/logo.png" alt="Zombie Street" width="280">
 
 Mürekkep noir tarzında, yukarıdan bakışlı bir zombi nişancı oyunu. Gece, tek bir cadde ve dalga
 dalga gelen zombiler. Ne kadar dayanabilirsin?
