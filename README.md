@@ -2,8 +2,8 @@
 
 <img src="gorseller/logo.png" alt="Zombie Street" width="280">
 
-Mürekkep noir tarzında, yukarıdan bakışlı bir zombi nişancı oyunu. Gece, tek bir cadde ve dalga
-dalga gelen zombiler. Ne kadar dayanabilirsin?
+Mürekkep noir tarzında, yukarıdan bakışlı bir zombi nişancı oyunu. Gece, bir cadde, nehrin
+üstünde barikatlı bir köprü ve dalga dalga gelen zombiler. Ne kadar dayanabilirsin?
 
 > Erken deneme sürümü (prototip). Ücretsiz indirip oynayabilirsin.
 
@@ -37,6 +37,9 @@ dalga gelen zombiler. Ne kadar dayanabilirsin?
   ateş, şok, patlayıcı, doktor ve atılma güçleri, fazladan can, bomba ya da ganimet çıkar.
   Ne zaman neyi alacağını düşün.
 - Her 5. dalgada bir boss gelir: USTABAŞI, KASAP, KAFES.
+- 10. dalgada final boss **KÖPRÜ BEKÇİSİ** gelir. Onu yenersen köprünün barikatı patlar; karşıya
+  geçip **KARŞI YAKA**'ya, ordunun terk edilmiş karantina kampına varırsın. 20. dalgada orada
+  yeni bir final boss bekler: **BAŞ DOKTOR**.
 - Ölünce garaja dönersin. Kazandığın puanla caddeyi döşersin: patlayıcı varil, ateş varili,
   dikenli tel, kum torbası, hurda araba, mayın, sağlık dolabı, bomba sandığı ve taret. Koyduğun
   her şey kalıcıdır ve her dalgada yenilenir. Atölyede yeni silahlar, tezgâhta kalıcı
@@ -45,7 +48,7 @@ dalga gelen zombiler. Ne kadar dayanabilirsin?
 | | Telefon | Bilgisayar |
 |---|---|---|
 | Hareket | Sol çubuk | WASD |
-| Ateş | ATEŞ tuşu (en yakın zombiye nişan alır) | Fare ile nişan al, sol tık |
+| Ateş | ATEŞ tuşu (en yakın zombiye nişan alır; duraklat menüsünden OTO NİŞAN'ı kapatırsan ATEŞ'e basılı tutup parmağını kaydırarak kendin nişan alırsın) | Fare ile nişan al, sol tık |
 | Bomba | BOMBA tuşu (en kalabalık zombi grubuna nişan alır) | G ya da sağ tık |
 | Atılma | ATIL tuşu (ATEŞ'in üstünde) | Boşluk ya da Shift |
 
@@ -61,7 +64,9 @@ dalga gelen zombiler. Ne kadar dayanabilirsin?
 | | |
 |---|---|
 | ![TÜKÜREN](gorseller/tukuren.png) | ![Asit ve PATLAYAN](gorseller/asit.png) |
-| ![CADDE ekranı: puanla caddeye eşya koy](gorseller/cadde_ekrani.png) | ![Dalga ödülü](gorseller/odul.png) |
+| ![CADDE ekranı: puanla caddeye eşya koy](gorseller/cadde_ekrani.png) | ![Final ödülü](gorseller/odul.png) |
+| ![Final boss KÖPRÜ BEKÇİSİ](gorseller/kopru_bekcisi.png) | ![KARŞI YAKA: karantina kampı](gorseller/karsi_yaka.png) |
+
 
 ## Teşekkürler
 - Zombi iskeletleri ve animasyonları: [Quaternius](https://quaternius.com) (CC0)
