@@ -32,6 +32,8 @@ Mürekkep noir tarzında, yukarıdan bakışlı bir zombi nişancı oyunu. Gece,
 
 ## Nasıl oynanır
 - Garajdan silahını seçip kepengi aç ve caddeye çık.
+- Sağ üstteki mini haritada sokakları, zombileri (kırmızı noktalar) ve bossu görürsün. Dalga sayacı
+  final bossa kalan yolu gösterir: 3/10, 4/10 ...
 - Zombiler rögarlardan dalga dalga çıkar. Her dalga daha kalabalık ve daha güçlüdür.
 - Her dalgadan sonra bir ödül seçersin. Silahın 2-3 dalgada bir güçlenir; aradaki dalgalarda
   ateş, şok, patlayıcı, doktor ve atılma güçleri, fazladan can, bomba ya da ganimet çıkar.
@@ -66,6 +68,8 @@ Mürekkep noir tarzında, yukarıdan bakışlı bir zombi nişancı oyunu. Gece,
 | ![TÜKÜREN](gorseller/tukuren.png) | ![Asit ve PATLAYAN](gorseller/asit.png) |
 | ![CADDE ekranı: puanla caddeye eşya koy](gorseller/cadde_ekrani.png) | ![Final ödülü](gorseller/odul.png) |
 | ![Final boss KÖPRÜ BEKÇİSİ](gorseller/kopru_bekcisi.png) | ![KARŞI YAKA: karantina kampı](gorseller/karsi_yaka.png) |
+| ![Garaj](gorseller/garaj.png) | ![Mini harita](gorseller/mini_harita.png) |
+
 
 
 ## Teşekkürler
