@@ -46,6 +46,10 @@ Mürekkep noir tarzında, yukarıdan bakışlı bir zombi nişancı oyunu. Gece,
   dikenli tel, kum torbası, hurda araba, mayın, sağlık dolabı, bomba sandığı ve taret. Koyduğun
   her şey kalıcıdır ve her dalgada yenilenir. Atölyede yeni silahlar, tezgâhta kalıcı
   güçlendirmeler açarsın. Her koşuda biraz daha ileri gidersin.
+- Caddedeki eşyalar köprüden geçmez. KARŞI YAKA eşyasız başlar; köprüyü bir kez geçtikten sonra
+  CADDE ekranındaki **KARŞI YAKA** sekmesinden oraya ayrıca eşya kurarsın.
+- İlk koşuda 10. dalgayı geçmek kolay değil: tezgâhı, atölyeyi ve caddeyi kullan.
+
 
 | | Telefon | Bilgisayar |
 |---|---|---|
@@ -69,6 +73,7 @@ Mürekkep noir tarzında, yukarıdan bakışlı bir zombi nişancı oyunu. Gece,
 | ![CADDE ekranı: puanla caddeye eşya koy](gorseller/cadde_ekrani.png) | ![Final ödülü](gorseller/odul.png) |
 | ![Final boss KÖPRÜ BEKÇİSİ](gorseller/kopru_bekcisi.png) | ![KARŞI YAKA: karantina kampı](gorseller/karsi_yaka.png) |
 | ![Garaj](gorseller/garaj.png) | ![Mini harita](gorseller/mini_harita.png) |
+| ![KARŞI YAKA'nın ayrı eşyaları](gorseller/karsi_yaka_ekrani.png) | ![Uçan mermiler ve namlu alevi](gorseller/mermiler.png) |
 
 
 
