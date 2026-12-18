@@ -5,9 +5,9 @@
 Mürekkep noir tarzında, yukarıdan bakışlı bir zombi nişancı oyunu. Bir gece nehirden ışıksız bir
 gemi geldi, sabaha şehir zombilerindi. Kalabalıkta kızın Defne'yi kaybettin. "Ayrı düşersek
 lunaparkta buluşalım. Dönme dolabın önünde." Lunapark nehrin öbür yakasında; arada bir cadde,
-bir köprü, bir karantina kampı ve bir metro var.
+bir köprü, bir karantina kampı, bir metro ve bir liman var.
 
-> Erken erişim sürümü (1.8). Ücretsiz indirip oynayabilirsin.
+> Erken erişim sürümü (1.9). Ücretsiz indirip oynayabilirsin.
 
 ![Cumhuriyet Caddesi](gorseller/kavsak.png)
 
@@ -52,10 +52,13 @@ gelir; onu yenince yol açılır ve bir sonraki haritaya geçersin.
 | 2 | **KÖPRÜ**: köprüye çarpmış bir gemi, gişeler, terk edilmiş arabalar | 11-17 | KÖPRÜ BEKÇİSİ |
 | 3 | **KARANTİNA KAMPI**: çadırlar, tel örgüler, projektörler (ışıkta durursan siren çalar, fazladan zombi gelir) | 18-24 | ÇAVUŞ |
 | 4 | **KARŞIYAKA METROSU**: iki ray hattı, duran son tren, ada peron, turnikeler | 25-31 | MAKİNİST |
+| 5 | **LİMAN**: sisli bir konteyner limanı, rıhtımda bir gemi ve bir balıkçı teknesi, dev bir vinç, boşaltılmış bir balık tezgâhı | 32-38 | BALIKÇI |
 
 Metroda raylara düşülmez; mermiler rayların üstünden geçer ama karşıya sadece tahta geçitlerden
-yürünür. Zombiler raylardan perona tırmanır. Sonrası (liman, orman, lunapark) yeni sürümlerde
-gelecek; o zamana kadar metroda dalgalar sürer: ne kadar dayanabilirsin?
+yürünür. Zombiler raylardan perona tırmanır. MAKİNİST ölünce metronun servis kapısı açılır ve
+kısa bir tünelden limana çıkarsın. Limanda zombiler denizden rıhtıma tırmanır, açık bir
+konteynerden de çıkar. Sonrası (karlı orman, lunapark) yeni sürümlerde gelecek; o zamana kadar
+limanda dalgalar sürer: ne kadar dayanabilirsin?
 
 ## Nasıl oynanır
 - Garajdan silahını seçip kepengi aç ve sokağa çık.
@@ -67,7 +70,7 @@ gelecek; o zamana kadar metroda dalgalar sürer: ne kadar dayanabilirsin?
 - Her haritanın ortasında bir ara boss gelir: USTABAŞI, KASAP ya da KAFES.
 - Ölünce garaja dönersin. Kazandığın puanla haritaları döşersin: patlayıcı varil, ateş varili,
   dikenli tel, kum torbası, hurda araba, mayın, sağlık dolabı, bomba sandığı ve taret. Her
-  haritanın eşyası ayrıdır (CADDE ekranındaki sekmeler: CADDE, KÖPRÜ, KAMP, METRO). Koyduğun her
+  haritanın eşyası ayrıdır (CADDE ekranındaki sekmeler: CADDE, KÖPRÜ, KAMP, METRO, LİMAN). Koyduğun her
   şey kalıcıdır ve her dalgada yenilenir. Atölyede yeni silahlar, tezgâhta kalıcı güçlendirmeler
   açarsın. Her koşuda biraz daha ileri gidersin.
 
@@ -92,7 +95,8 @@ gelecek; o zamana kadar metroda dalgalar sürer: ne kadar dayanabilirsin?
 | ![TÜKÜREN](gorseller/tukuren.png) | ![Asit ve PATLAYAN](gorseller/asit.png) |
 | ![Final boss KÖPRÜ BEKÇİSİ](gorseller/kopru_bekcisi.png) | ![KARANTİNA KAMPI: projektörler](gorseller/kamp.png) |
 | ![Kampta metro kepengi açıldı](gorseller/metro_kepengi.png) | ![KARŞIYAKA METROSU](gorseller/metro.png) |
-| ![Final boss MAKİNİST](gorseller/makinist.png) | ![CADDE ekranı: her haritaya ayrı eşya](gorseller/cadde_ekrani.png) |
+| ![Final boss MAKİNİST](gorseller/makinist.png) | ![LİMAN: rıhtım ve pençe izleri](gorseller/liman.png) |
+| ![Final boss BALIKÇI](gorseller/balikci.png) | ![CADDE ekranı: her haritaya ayrı eşya](gorseller/cadde_ekrani.png) |
 | ![Garaj](gorseller/garaj.png) | ![Uçan mermiler ve namlu alevi](gorseller/mermiler.png) |
 
 ## Teşekkürler
