@@ -7,9 +7,19 @@ gemi geldi, sabaha şehir zombilerindi. Kalabalıkta kızın Defne'yi kaybettin.
 lunaparkta buluşalım. Dönme dolabın önünde." Lunapark nehrin öbür yakasında; arada bir cadde,
 bir köprü, bir karantina kampı, bir metro ve bir liman var.
 
-> Erken erişim sürümü (1.9). Ücretsiz indirip oynayabilirsin.
+> Erken erişim sürümü (2.0). Ücretsiz indirip oynayabilirsin.
 
-![Cumhuriyet Caddesi](gorseller/kavsak.png)
+![Cumhuriyet Caddesi'nin final bossu HURDACI](gorseller/hurdaci.png)
+
+## Yeni: 2.0, dev görsel güncelleme
+Oyundaki bütün 3D modeller baştan yapıldı, toplam 211 model: kahraman, zombiler, bosslar, silahlar,
+araçlar, binalar ve sokaktaki her eşya. Haritalar, kurallar ve kayıtların aynı kaldı.
+
+| Önce | Şimdi |
+|---|---|
+| ![Kahraman, önce](gorseller/kahraman_once.jpg) | ![Kahraman, şimdi](gorseller/kahraman_simdi.jpg) |
+| ![Zombiler, önce](gorseller/zombi_once.jpg) | ![Zombiler, şimdi](gorseller/zombi_simdi.jpg) |
+| ![HURDACI, önce](gorseller/boss_once.jpg) | ![HURDACI, şimdi](gorseller/boss_simdi.jpg) |
 
 ## İndir
 
@@ -21,11 +31,12 @@ bir köprü, bir karantina kampı, bir metro ve bir liman var.
 ### Android telefona kurulum
 1. `ZombieStreet.apk` dosyasını telefonda indir ve aç.
 2. Telefon "bu kaynaktan uygulama yüklemeye izin ver" diye sorarsa izin ver.
-3. Play Koruma "tanınmayan uygulama" uyarısı verebilir. Oyun Play Store'da olmadığı için bu
-   uyarı çıkar; "Yine de yükle" de.
+3. Play Koruma "tanınmayan uygulama" uyarısı verebilir. Dosya Play Store dışından
+   kurulduğu için bu uyarı çıkar; "Yine de yükle" de.
 4. Gerekenler: Android 8 veya üstü, 64 bit bir telefon.
 5. Yeni sürüm çıkınca yenisini eskisinin üstüne kur. Kayıtların silinmez (eski adı "Zombi Prototip"
    olan sürümün üstüne de kurulur).
+6. Oyunu Play Store'dan kurduysan bu dosyaya gerek yok: güncellemen oradan gelir.
 
 ### Windows bilgisayara kurulum
 1. `ZombieStreet-Windows.zip` dosyasını indir, sağ tıkla ve "Tümünü ayıkla" de.
@@ -92,12 +103,11 @@ limanda dalgalar sürer: ne kadar dayanabilirsin?
 
 | | |
 |---|---|
-| ![TÜKÜREN](gorseller/tukuren.png) | ![Asit ve PATLAYAN](gorseller/asit.png) |
-| ![Final boss KÖPRÜ BEKÇİSİ](gorseller/kopru_bekcisi.png) | ![KARANTİNA KAMPI: projektörler](gorseller/kamp.png) |
+| ![CUMHURİYET CADDESİ: asit ve 30'luk seri](gorseller/asit.png) | ![Garaj](gorseller/garaj.png) |
+| ![Final boss KÖPRÜ BEKÇİSİ](gorseller/kopru_bekcisi.png) | ![KARANTİNA KAMPI: projektör seni gördü](gorseller/kamp.png) |
 | ![Kampta metro kepengi açıldı](gorseller/metro_kepengi.png) | ![KARŞIYAKA METROSU](gorseller/metro.png) |
-| ![Final boss MAKİNİST](gorseller/makinist.png) | ![LİMAN: rıhtım ve pençe izleri](gorseller/liman.png) |
+| ![Final boss MAKİNİST](gorseller/makinist.png) | ![LİMAN: 33. dalga](gorseller/liman.png) |
 | ![Final boss BALIKÇI](gorseller/balikci.png) | ![CADDE ekranı: her haritaya ayrı eşya](gorseller/cadde_ekrani.png) |
-| ![Garaj](gorseller/garaj.png) | ![Uçan mermiler ve namlu alevi](gorseller/mermiler.png) |
 
 ## Teşekkürler
 - Zombi iskeletleri ve animasyonları: [Quaternius](https://quaternius.com) (CC0)
