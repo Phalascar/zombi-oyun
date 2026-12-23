@@ -7,19 +7,24 @@ gemi geldi, sabaha şehir zombilerindi. Kalabalıkta kızın Defne'yi kaybettin.
 lunaparkta buluşalım. Dönme dolabın önünde." Lunapark nehrin öbür yakasında; arada bir cadde,
 bir köprü, bir karantina kampı, bir metro ve bir liman var.
 
-> Erken erişim sürümü (2.0). Ücretsiz indirip oynayabilirsin.
+> Erken erişim sürümü (2.2). Ücretsiz indirip oynayabilirsin.
 
-![Cumhuriyet Caddesi'nin final bossu HURDACI](gorseller/hurdaci.png)
+![Cumhuriyet Caddesi'nin final bossu HURDACI](gorseller/hurdaci.jpg)
 
-## Yeni: 2.0, dev görsel güncelleme
-Oyundaki bütün 3D modeller baştan yapıldı, toplam 211 model: kahraman, zombiler, bosslar, silahlar,
-araçlar, binalar ve sokaktaki her eşya. Haritalar, kurallar ve kayıtların aynı kaldı.
+## Yeni: 2.2, her şey baştan yapıldı
+2.0'ın görüntüsünü yeterli bulmadım, oyunu yeniden modelledim: kahraman, zombiler, bosslar, silahlar,
+araçlar, binalar ve pazardaki tezgâha kadar bütün eşyalar. Işık, gölge, kan ve sokak da yenilendi.
+Her boss artık kendi giriş sahnesiyle geliyor. Haritalar, kurallar ve kayıtların aynı kaldı.
+
+Solda 2.0, sağda 2.2. Aynı oyun, aynı kamera:
 
 | Önce | Şimdi |
 |---|---|
 | ![Kahraman, önce](gorseller/kahraman_once.jpg) | ![Kahraman, şimdi](gorseller/kahraman_simdi.jpg) |
-| ![Zombiler, önce](gorseller/zombi_once.jpg) | ![Zombiler, şimdi](gorseller/zombi_simdi.jpg) |
 | ![HURDACI, önce](gorseller/boss_once.jpg) | ![HURDACI, şimdi](gorseller/boss_simdi.jpg) |
+| ![Zombiler, önce](gorseller/zombi_once.jpg) | ![Zombiler, şimdi](gorseller/zombi_simdi.jpg) |
+| ![Kamp, önce](gorseller/kamp_once.jpg) | ![Kamp, şimdi](gorseller/kamp_simdi.jpg) |
+| ![Metro, önce](gorseller/metro_once.jpg) | ![Metro, şimdi](gorseller/metro_simdi.jpg) |
 
 ## İndir
 
@@ -103,11 +108,12 @@ limanda dalgalar sürer: ne kadar dayanabilirsin?
 
 | | |
 |---|---|
-| ![CUMHURİYET CADDESİ: asit ve 30'luk seri](gorseller/asit.png) | ![Garaj](gorseller/garaj.png) |
-| ![Final boss KÖPRÜ BEKÇİSİ](gorseller/kopru_bekcisi.png) | ![KARANTİNA KAMPI: projektör seni gördü](gorseller/kamp.png) |
-| ![Kampta metro kepengi açıldı](gorseller/metro_kepengi.png) | ![KARŞIYAKA METROSU](gorseller/metro.png) |
-| ![Final boss MAKİNİST](gorseller/makinist.png) | ![LİMAN: 33. dalga](gorseller/liman.png) |
-| ![Final boss BALIKÇI](gorseller/balikci.png) | ![CADDE ekranı: her haritaya ayrı eşya](gorseller/cadde_ekrani.png) |
+| ![CUMHURİYET CADDESİ: 9. dalga, 35'lik seri](gorseller/asit.jpg) | ![Garaj](gorseller/garaj.jpg) |
+| ![Final boss KÖPRÜ BEKÇİSİ](gorseller/kopru_bekcisi.jpg) | ![KARANTİNA KAMPI: ara boss KAFES](gorseller/kamp.jpg) |
+| ![Final boss ÇAVUŞ](gorseller/cavus.jpg) | ![Kampta metro kepengi açıldı](gorseller/metro_kepengi.jpg) |
+| ![KARŞIYAKA METROSU: ara boss USTABAŞI](gorseller/metro.jpg) | ![Final boss MAKİNİST](gorseller/makinist.jpg) |
+| ![LİMAN: ara boss KASAP](gorseller/liman.jpg) | ![Final boss BALIKÇI](gorseller/balikci.jpg) |
+| ![CADDE ekranı: her haritaya ayrı eşya](gorseller/cadde_ekrani.jpg) | |
 
 ## Teşekkürler
 - Zombi iskeletleri ve animasyonları: [Quaternius](https://quaternius.com) (CC0)
